@@ -98,6 +98,9 @@ Example (first 4 states):
 The full 64‑state genome is included in:
 - genomes/human-evolution-genome.md
 
+The formal specification is included in:
+- genomes/human-evolution-genome-specification.md
+
 ---
 
 ## 5. Repository Structure
@@ -120,6 +123,7 @@ subit-tetraksis/
 │  
 ├── genomes/  
 │   ├── human-evolution-genome.md  
+│   ├── human-evolution-genome-specification.md  
 │   ├── human-evolution-cycles.md  
 │   └── human-evolution-transitions.md  
 │  
